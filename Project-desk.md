@@ -16,6 +16,7 @@ Created a database of ASN to geolocation mapping using WHOIS database.
 Proved densification of Ipv4 core.
 
 ##Future Work
-Reduce the time lapse generation time. 
-Reduce the granularity of time lapse from 2 hours to 15 minutes.
-Create AS-level path trace for the Internet.
+* Reduce the time lapse generation time. 
+* Reduce the granularity of time lapse from 2 hours to 15 minutes.
+* Create AS-level path trace for the Internet.
+* Interactive visualizations and reports in the form of a web application.  
